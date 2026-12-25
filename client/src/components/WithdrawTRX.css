@@ -1,0 +1,163 @@
+/* Container for the withdraw section */
+.withdraw-trx-container {
+  background-color: #0d1117;
+  color: #c9d1d9;
+  padding: 30px;
+  width: 100%;
+  max-width: 500px;
+  margin: 20px auto;
+  border-radius: 12px;
+  box-shadow: 0 0 12px rgba(88, 166, 255, 0.2);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  box-sizing: border-box;
+}
+
+/* Heading */
+.withdraw-trx-container h2 {
+  color: #58a6ff;
+  margin-bottom: 24px;
+  text-align: center;
+}
+
+/* Input group */
+.input-group {
+  margin-bottom: 18px;
+  display: flex;
+  flex-direction: column;
+}
+
+.input-group label {
+  font-size: 14px;
+  margin-bottom: 8px;
+  color: #c9d1d9;
+}
+
+.input-group input {
+  width: 100%;
+  background-color: #161b22;
+  border: 1px solid #30363d;
+  color: #c9d1d9;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 15px;
+  box-sizing: border-box;
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+
+.input-group input:focus {
+  border-color: #58a6ff;
+}
+
+/* Withdraw button */
+.withdraw-button {
+  width: 100%;
+  background-color: #238636;
+  color: #ffffff;
+  border: none;
+  padding: 12px 20px;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.withdraw-button:hover:not(:disabled) {
+  background-color: #2ea043;
+}
+
+.withdraw-button:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+/* Status Banner */
+.status-banner {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 18px;
+  padding: 14px 16px;
+  border-radius: 10px;
+  border: 1px solid transparent;
+  animation: fadeSlideIn 0.3s ease-out;
+}
+
+.status-success {
+  background: linear-gradient(135deg, rgba(35, 134, 54, 0.25), rgba(22, 27, 34, 0.95));
+  border-color: #3fb950;
+  box-shadow: 0 0 14px rgba(63, 185, 80, 0.25);
+}
+
+.status-error {
+  background: linear-gradient(135deg, rgba(248, 81, 73, 0.2), rgba(22, 27, 34, 0.95));
+  border-color: rgba(248, 81, 73, 0.6);
+  box-shadow: 0 0 14px rgba(248, 81, 73, 0.18);
+}
+
+.status-icon {
+  font-size: 22px;
+  line-height: 1;
+  flex-shrink: 0;
+}
+
+.status-content {
+  flex: 1;
+}
+
+.status-content h4 {
+  margin: 0 0 3px;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.status-success .status-content h4 {
+  color: #56d364;
+}
+
+.status-error .status-content h4 {
+  color: #f85149;
+}
+
+.status-content p {
+  margin: 0;
+  font-size: 13px;
+  color: #c9d1d9;
+}
+
+.status-close {
+  background: transparent;
+  border: none;
+  color: #8b949e;
+  font-size: 20px;
+  line-height: 1;
+  cursor: pointer;
+  padding: 0 4px;
+}
+
+.status-close:hover {
+  color: #e6edf3;
+}
+
+@keyframes fadeSlideIn {
+  from {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 480px) {
+  .withdraw-trx-container {
+    padding: 18px;
+    margin: 10px auto;
+    border-radius: 10px;
+  }
+
+  .withdraw-trx-container h2 {
+    font-size: 1.35rem;
+  }
+}

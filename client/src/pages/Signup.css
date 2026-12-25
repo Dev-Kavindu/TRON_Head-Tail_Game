@@ -1,0 +1,118 @@
+.auth-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #010409;
+  padding: 20px;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.signup-form {
+  width: 100%;
+  max-width: 360px;
+  padding: 32px;
+  background: #0d1117;
+  color: #c9d1d9;
+  border: 1px solid #30363d;
+  border-radius: 12px;
+  box-shadow: 0 0 18px rgba(88, 166, 255, 0.15);
+  box-sizing: border-box;
+}
+
+.signup-form h2 {
+  text-align: center;
+  margin: 0 0 22px;
+  color: #58a6ff;
+  font-size: 24px;
+}
+
+.signup-form input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 14px;
+  background-color: #161b22;
+  color: #c9d1d9;
+  border: 1px solid #30363d;
+  border-radius: 8px;
+  font-size: 15px;
+  box-sizing: border-box;
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+
+.signup-form input:focus {
+  border-color: #58a6ff;
+}
+
+.signup-form button {
+  width: 100%;
+  padding: 12px;
+  background: #238636;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.signup-form button:hover:not(:disabled) {
+  background: #2ea043;
+}
+
+.signup-form button:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.auth-alert {
+  padding: 10px 12px;
+  border-radius: 8px;
+  font-size: 14px;
+  margin-bottom: 14px;
+  text-align: center;
+  animation: fadeIn 0.25s ease-out;
+}
+
+.auth-alert-success {
+  background-color: rgba(35, 134, 54, 0.22);
+  border: 1px solid #3fb950;
+  color: #56d364;
+}
+
+.auth-alert-error {
+  background-color: rgba(248, 81, 73, 0.18);
+  border: 1px solid rgba(248, 81, 73, 0.6);
+  color: #f85149;
+}
+
+.auth-switch {
+  margin: 16px 0 0;
+  text-align: center;
+  font-size: 14px;
+  color: #8b949e;
+}
+
+.auth-switch a {
+  color: #58a6ff;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.auth-switch a:hover {
+  text-decoration: underline;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

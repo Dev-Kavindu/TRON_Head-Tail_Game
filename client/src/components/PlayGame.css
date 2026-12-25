@@ -1,0 +1,286 @@
+/* Container for the play game section */
+.play-game-container {
+  background-color: #0d1117;
+  color: #c9d1d9;
+  padding: 30px;
+  width: 100%;
+  max-width: 520px;
+  margin: 20px auto;
+  border-radius: 12px;
+  box-shadow: 0 0 12px rgba(88, 166, 255, 0.2);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  box-sizing: border-box;
+}
+
+/* Heading */
+.play-game-container h2 {
+  color: #58a6ff;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+/* Balance box */
+.trx-balance {
+  background-color: #161b22;
+  border: 1px solid #30363d;
+  padding: 12px 16px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  text-align: center;
+  font-size: 16px;
+}
+
+/* Bet choice buttons */
+.bet-choice {
+  margin-bottom: 18px;
+}
+
+.bet-choice label,
+.bet-amount label {
+  display: block;
+  font-size: 14px;
+  margin-bottom: 8px;
+  color: #c9d1d9;
+}
+
+.bet-choice-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.bet-choice button {
+  flex: 1;
+  background-color: #161b22;
+  color: #c9d1d9;
+  border: 1px solid #30363d;
+  padding: 10px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 15px;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.bet-choice button.selected {
+  background-color: #1f6feb;
+  border-color: #58a6ff;
+  color: #ffffff;
+}
+
+/* Bet amount input */
+.bet-amount {
+  margin-bottom: 18px;
+}
+
+.bet-amount input {
+  width: 100%;
+  background-color: #161b22;
+  border: 1px solid #30363d;
+  color: #c9d1d9;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 15px;
+  box-sizing: border-box;
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+
+.bet-amount input:focus {
+  border-color: #58a6ff;
+}
+
+/* Place bet button */
+.place-bet-button {
+  width: 100%;
+  background-color: #238636;
+  color: #ffffff;
+  border: none;
+  padding: 12px 20px;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.place-bet-button:hover {
+  background-color: #2ea043;
+}
+
+/* Active placed bet summary */
+.selected-bet {
+  background-color: #161b22;
+  border: 1px solid #1f6feb;
+  padding: 12px 16px;
+  border-radius: 10px;
+  margin-top: 16px;
+}
+
+.active-bet-badge {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.6px;
+  padding: 3px 8px;
+  border-radius: 999px;
+  background-color: rgba(31, 111, 235, 0.2);
+  color: #58a6ff;
+  margin-bottom: 6px;
+}
+
+.selected-bet p {
+  margin: 5px 0;
+  font-size: 14px;
+}
+
+/* Result banner (WIN = WOW look, LOSE = SAD look) */
+.result-banner {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-top: 18px;
+  padding: 16px 18px;
+  border-radius: 12px;
+  border: 1px solid transparent;
+  box-sizing: border-box;
+}
+
+.result-icon {
+  font-size: 38px;
+  line-height: 1;
+  flex-shrink: 0;
+}
+
+.result-content h4 {
+  margin: 0 0 4px;
+  font-size: 17px;
+  letter-spacing: 0.4px;
+}
+
+.result-amount {
+  margin: 0 0 4px;
+  font-size: 20px;
+  font-weight: 800;
+}
+
+.result-meta {
+  margin: 0;
+  font-size: 13px;
+  opacity: 0.85;
+}
+
+/* WIN: Glowing Emerald + Gold */
+.result-banner.win-card {
+  background: linear-gradient(135deg, rgba(35, 134, 54, 0.28), rgba(210, 153, 34, 0.18));
+  border-color: #3fb950;
+  box-shadow: 0 0 20px rgba(63, 185, 80, 0.35), inset 0 0 12px rgba(255, 215, 0, 0.12);
+  animation: winPop 0.55s ease-out;
+}
+
+.result-banner.win-card h4,
+.result-banner.win-card .result-amount {
+  color: #56d364;
+}
+
+.result-banner.win-card .result-icon {
+  animation: trophyBounce 1.2s ease-in-out infinite;
+}
+
+/* LOSE: Muted Dark Crimson */
+.result-banner.lose-card {
+  background: linear-gradient(135deg, rgba(248, 81, 73, 0.18), rgba(22, 27, 34, 0.92));
+  border-color: rgba(248, 81, 73, 0.55);
+  box-shadow: 0 0 14px rgba(248, 81, 73, 0.2);
+  animation: sadShake 0.5s ease-in-out;
+}
+
+.result-banner.lose-card h4,
+.result-banner.lose-card .result-amount {
+  color: #f85149;
+}
+
+@keyframes winPop {
+  0% {
+    opacity: 0;
+    transform: scale(0.92);
+  }
+  70% {
+    opacity: 1;
+    transform: scale(1.03);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes trophyBounce {
+  0%, 100% {
+    transform: translateY(0) scale(1);
+  }
+  50% {
+    transform: translateY(-4px) scale(1.08);
+  }
+}
+
+@keyframes sadShake {
+  0%, 100% { transform: translateX(0); }
+  20% { transform: translateX(-6px); }
+  40% { transform: translateX(6px); }
+  60% { transform: translateX(-4px); }
+  80% { transform: translateX(4px); }
+}
+
+/* Winning bet section */
+.winning-bet {
+  margin-top: 22px;
+  padding-top: 16px;
+  border-top: 1px solid #30363d;
+  text-align: center;
+}
+
+.winning-bet h3 {
+  color: #58a6ff;
+  margin-bottom: 8px;
+}
+
+.winning-side-text {
+  font-size: 16px;
+  font-weight: 600;
+  color: #e6edf3;
+}
+
+.pulse-effect {
+  animation: pulse 0.8s ease-in-out 2;
+  color: #d2a8ff;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.08);
+  }
+}
+
+@media (max-width: 480px) {
+  .play-game-container {
+    padding: 18px;
+    margin: 10px auto;
+    border-radius: 10px;
+  }
+
+  .play-game-container h2 {
+    font-size: 1.35rem;
+  }
+
+  .result-banner {
+    padding: 14px;
+    gap: 12px;
+  }
+
+  .result-icon {
+    font-size: 32px;
+  }
+}

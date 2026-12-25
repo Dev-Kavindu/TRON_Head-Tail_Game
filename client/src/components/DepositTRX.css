@@ -1,0 +1,140 @@
+/* Container for the deposit section */
+.deposit-trx-container {
+  background-color: #0d1117;
+  color: #c9d1d9;
+  padding: 30px;
+  width: 100%;
+  max-width: 500px;
+  margin: 20px auto;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(88, 166, 255, 0.2);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  box-sizing: border-box;
+}
+
+/* Heading */
+.deposit-trx-container h2 {
+  color: #58a6ff;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+/* Label above address */
+.deposit-trx-container p {
+  font-size: 15px;
+  margin-bottom: 8px;
+}
+
+/* TRC20 address display box with inline copy icon */
+.trc20-address-box {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  background-color: #161b22;
+  border: 1px solid #30363d;
+  padding: 10px 12px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  box-sizing: border-box;
+}
+
+.trc20-address-text {
+  font-family: monospace;
+  font-size: 14px;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  text-align: left;
+  color: #58a6ff;
+  flex: 1;
+}
+
+/* Inline icon button */
+.copy-icon-btn {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 6px;
+  border: 1px solid #30363d;
+  background-color: #21262d;
+  color: #c9d1d9;
+  cursor: pointer;
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+
+.copy-icon-btn:hover {
+  background-color: #30363d;
+  border-color: #58a6ff;
+  color: #ffffff;
+}
+
+.copy-icon-btn.copied {
+  background-color: rgba(35, 134, 54, 0.25);
+  border-color: #2ea043;
+  color: #3fb950;
+}
+
+/* Legacy fallback if used anywhere */
+.trc20-address {
+  background-color: #161b22;
+  border: 1px solid #30363d;
+  padding: 12px;
+  border-radius: 8px;
+  font-family: monospace;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  margin-bottom: 20px;
+  text-align: center;
+  color: #58a6ff;
+}
+
+/* Update balance button */
+.update-balance-btn {
+  width: 100%;
+  background-color: #238636;
+  color: #ffffff;
+  border: none;
+  padding: 12px 20px;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  display: block;
+  margin: 0 auto;
+}
+
+.update-balance-btn:hover:not(:disabled) {
+  background-color: #2ea043;
+}
+
+.update-balance-btn:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+/* Message after checking balance */
+.balance-message {
+  margin-top: 20px;
+  font-size: 15px;
+  text-align: center;
+  color: #d2a8ff;
+}
+
+@media (max-width: 480px) {
+  .deposit-trx-container {
+    padding: 18px;
+    margin: 10px auto;
+    border-radius: 10px;
+  }
+
+  .deposit-trx-container h2 {
+    font-size: 1.35rem;
+  }
+
+  .trc20-address-text {
+    font-size: 12.5px;
+  }
+}
